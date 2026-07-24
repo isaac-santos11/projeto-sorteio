@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <script src="arquivo.js"></script>
+    <title>Sorteio</title>
+</head>
+
+<body>
+    <main>
+        <section id="logo">
+            <img id="logo-img" src="sort 1.png" alt="dado de seis lados">
+            <h1 id="title">Sorteio</h1>
+        </section>
+        <section id="raffle-section">
+            <h4 id="title-raffle">Sortear um numero</h4>
+            <article>
+                <input type="number" min="0" placeholder="entre" id="min" class="input">
+                <input type="number" min="1" placeholder="e" id="max" class="input">
+            </article>
+            <button id="raffle-btn" onclick="raffle()">Sortear</button>
+        </section>
+    </main>
+    <section id="result-section">
+        <h2 id="title-result">Resultado</h2>
+        <article id="result-article">
+            <p id="result"></p>
+        </article>
+    </section>
+</body>
+
+</html>
